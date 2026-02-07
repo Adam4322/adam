@@ -1,0 +1,28 @@
+.login{
+     margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+    font-size: 80px;
+}
+.input{
+    width: 100%;
+    padding:12px 15px ;
+    margin: 10px 0;
+   bottom: 1px solid #ccc;
+  border-radius: 5px;
+ box-sizing: border-box ; 
+ background-color: azure;
+}
+.button{
+     width: 100%;
+     padding:12px ;
+      background-color: #4caf50;
+     border: none;
+     border-radius: 5px;
+     color: white;
+     font-size: 16px;
+     cursor:pointer ;   
+}
+button:hover{
+    background-color:#55bf58 ;
+}
