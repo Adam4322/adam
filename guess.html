@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Guessing Game</title>
+  <link rel="stylesheet" href="guess.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1>🎯 Guess the Number</h1>
+    <p>Pick a number between <b>1</b> and <b>10</b></p>
+
+    <input type="number" id="guessInput" min="1" max="10" />
+    <button onclick="checkGuess()">Guess</button>
+
+    <p id="too-low" class="msg low"></p>
+    <p id="too-high" class="msg high"></p>
+    <p id="correct" class="msg correct"></p>
+  </div>
+
+  <script src="guess.js"></script>
+</body>
+</html>
